@@ -1,7 +1,6 @@
 # Portfolio Projects
 
-Hi, I’m Nihira Sharma. This portfolio includes my projects in data analytics, machine learning, natural language processing, AI-assisted data analysis, statistics, risk modelling and interactive dashboard development. The projects use tools such as Python, R, SQL, PostgreSQL, SQLite, the OpenAI Agents SDK, Power BI, Tableau, Streamlit and Shiny.
-
+Hi, I’m Nihira Sharma. This portfolio includes my projects in data analytics, business intelligence, machine learning, natural language processing, AI-assisted data analysis, statistics, risk modelling and interactive dashboard development. The projects use tools such as Python, R, SQL, PostgreSQL, SQLite, the OpenAI Agents SDK, Power BI, Tableau, Streamlit and Shiny.
 
 ## Projects
 
@@ -180,7 +179,29 @@ An interactive R/Shiny dashboard for studying stock prices, trends, risk and vol
 
 ---
 
-### 8. Automated EDA Tool
+### 8. Airline Operations Analytics
+
+An airline operations analytics project covering 7 million US domestic flight records from 2025. Python and DuckDB prepare and validate the data, while three Tableau dashboards explore service reliability, disruption hotspots and delay severity.
+
+- Tools: Python, SQL, DuckDB, Tableau Public
+- Repo: [Airline Operations Analytics](https://github.com/Nihira11/airline-operations-analytics)
+- Live Dashboard: [Open Dashboard](https://public.tableau.com/app/profile/nihira.sharma/viz/AirlineOperations2025/01OperationsOverview)
+- Dashboard screenshot:
+
+[![Airline Operations Dashboard](https://raw.githubusercontent.com/Nihira11/airline-operations-analytics/main/reports/2025/dashboard_screenshots/01-operations-overview.png)](https://public.tableau.com/app/profile/nihira.sharma/viz/AirlineOperations2025/01OperationsOverview)
+
+Highlights:
+
+1. Combined all 12 monthly BTS datasets into a validated dataset containing 7,001,619 flight records
+2. Created three interactive dashboards: Operations Overview, Disruption Hotspots and Delay Diagnostics
+3. Measured an arrival on-time rate of 77.69%, a cancellation rate of 1.47% and a 152-minute P90 delay among eligible arrivals delayed at least 15 minutes
+4. Used SQL to compare airlines, airports, directional routes and departure windows, with minimum-volume thresholds for ranked comparisons
+5. Preserved all records, checked for duplicate flight identifiers and reconciled exported data against the analytical database
+6. Includes airline, date and airport filters, 30 automated tests, reproducible scripts and a business case study with investigation priorities
+
+---
+
+### 9. Automated EDA Tool
 An interactive Streamlit app that automatically analyses uploaded CSV files. It creates dataset summaries, finds missing values and outliers, studies distributions and correlations, and produces automatic insights without requiring code.
 
 - Tools: Python, Streamlit, Pandas, Plotly, Matplotlib
@@ -205,7 +226,7 @@ An interactive Streamlit app that automatically analyses uploaded CSV files. It 
 
 ---
 
-### 9. Netflix Dashboard
+### 10. Netflix Dashboard
 A Power BI dashboard that analyses Netflix movies and television shows by genre, country, rating, and release year.
 
 - Tools: Power BI, Power Query, DAX, Excel, CSV
@@ -229,7 +250,7 @@ A Power BI dashboard that analyses Netflix movies and television shows by genre,
 
 ## Skills Demonstrated
 
-- **Languages & Querying:** Python, R, SQL, PostgreSQL, SQLite
+- **Languages, Querying & Databases:** Python, R, SQL, PostgreSQL, SQLite, DuckDB
 - **Machine Learning:** XGBoost, LightGBM, Logistic Regression, Random Forest, Isolation Forest, K-Means clustering, SHAP explainability, feature engineering (WOE/IV, z-scores), data leakage detection
 - **NLP & Search:** spaCy entity extraction, taxonomy matching against 14k terms, sentence-transformer embeddings, pgvector similarity search, BM25 keyword scoring
 - **AI Applications:** OpenAI Agents SDK, natural-language SQL analysis, SQL validation, follow-up context, persistent dataset definitions, live-AI regression evaluation
@@ -238,7 +259,6 @@ A Power BI dashboard that analyses Netflix movies and television shows by genre,
 - **Dashboards & BI:** Streamlit, Shiny, Power BI, Tableau, Plotly
 - **Software Practices:** Automated testing, modular code, reproducible notebooks, Textual terminal interfaces, independent result verification, version control (Git/GitHub)
 - **Business Impact:** Translating models into financial metrics (expected loss, revenue at risk) and stakeholder-ready recommendations
-
 
 ## Contact
 
